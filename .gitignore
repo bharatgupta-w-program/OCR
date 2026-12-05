@@ -1,0 +1,9 @@
+.venv/
+.ocr_cache/
+node_modules/
+__pycache__/
+tests/__pycache__/
+tmp/
+outputs/
+*.writing.xlsx
+*.settings.xlsx

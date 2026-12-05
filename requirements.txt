@@ -1,0 +1,7 @@
+# Tested installed packages; install Paddle GPU separately with setup.ps1.
+PyMuPDF>=1.26,<2
+numpy>=1.26,<3
+openpyxl>=3.1.5,<4
+opencv-python>=4.10,<5
+paddleocr==3.7.0
+filelock>=3,<5
